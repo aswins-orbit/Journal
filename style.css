@@ -325,6 +325,17 @@ footer {
 
     font-size: 19px;
 
+/* Link appearance */
+
+.site-category a {
+
+    color: #000000;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+}
 }
 
 
