@@ -270,3 +270,73 @@ footer {
     }
 
 }
+
+
+
+/* =====================================
+   INTERESTING SITES PAGE
+===================================== */
+
+.site-category {
+
+    margin-top: 55px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #dddddd;
+
+}
+
+
+/* Category headings */
+
+.site-category h2 {
+
+    font-size: 27px;
+
+    font-weight: normal;
+
+}
+
+
+/* Category descriptions */
+
+.site-category p {
+
+    font-size: 18px;
+
+}
+
+
+/* Website link list */
+
+.site-category ul {
+
+    padding-left: 25px;
+
+}
+
+
+/* Individual links */
+
+.site-category li {
+
+    margin-bottom: 12px;
+
+    font-size: 19px;
+
+}
+
+
+/* Link appearance */
+
+.site-category a {
+
+    color: #000000;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+}
+
